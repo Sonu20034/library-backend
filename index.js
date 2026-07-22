@@ -12,7 +12,10 @@ const issueRoutes = require("./routes/issueRoutes");
 connectDB();
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: "*",
+  credentials: true
+}));
 app.use(express.json());
 
 
